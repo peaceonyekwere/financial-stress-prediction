@@ -1,0 +1,3 @@
+Model,Accuracy,Precision (Stress),Recall (Stress),F1-Score (Stress),ROC-AUC
+Logistic Regression,0.68975,0.28,0.7,0.4,0.7531664215686276
+Random Forest,0.870625,0.74,0.21,0.33,0.7923623161764706
